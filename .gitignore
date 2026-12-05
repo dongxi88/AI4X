@@ -1,0 +1,7 @@
+*.bak
+*.bak[0-9]
+*.bak-*
+hidden.json
+lists.json
+tts_cache/
+*.json.tmp
